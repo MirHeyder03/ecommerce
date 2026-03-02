@@ -1,0 +1,42 @@
+{
+  "header": {
+    "cart": "Səbət",
+    "searchBy": "Axtarış üsulu",
+    "login": "Daxil ol"
+  },
+  "footer": {
+    "about": "Haqqında",
+    "aboutUs": "Bizim haqqımızda",
+    "ourBranches": "Filiallarımız",
+    "changelog": "Dəyişikliklər",
+    "quickLinks": "Tez keçidlər",
+    "faqs": "Tez-tez verilən suallar",
+    "recipes": "Reseptlər",
+    "contactUs": "Bizimlə əlaqə",
+    "helpSupport": "Kömək və Dəstək",
+    "termsOfService": "Xidmət şərtləri",
+    "privacyPolicy": "Məxfilik siyasəti",
+    "security": "Təhlükəsizlik",
+    "company": "Şirkət",
+    "blog": "Bloq",
+    "contact": "Əlaqə",
+    "social": "Sosial şəbəkələr",
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "twitter": "Twitter",
+    "copyright": "Bütün hüquqlar qorunur © {{year}} {{company}}"
+  },
+  "pageLoader": {
+    "loading": "Yüklənir..."
+  },
+  "pageError": {
+    "title": "Bir xəta baş verdi",
+    "description": "Bağışlayın – gözlənilməz bir xəta baş verdi. Zəhmət olmasa səhifəni yeniləyin və ya bir az sonra yenidən cəhd edin.",
+    "reload": "Təkrar cəhd et"
+  },
+  "notFound": {
+    "title": "Səhifə tapılmadı",
+    "description": "Axtardığınız səhifə mövcud deyil. Zəhmət olmasa yenidən axtarış edin və ya aşağıdakı düymə ilə geri dönün.",
+    "goBack": "Geri qayıt"
+  }
+}
